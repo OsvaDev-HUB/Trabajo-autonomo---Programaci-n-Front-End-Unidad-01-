@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panzerwaffe: Evolución de los Blindados Alemanes (1935-1945)</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Panzerwaffe: Evolución de los Blindados Alemanes (1935-1945)</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <button><a href="#inicio">Inicio</a></button>
+            <button><a href="#modelos-destacados">Tanques Ligeros y Medios</a></button>
+            <button><a href="#modelos-destacados">Pesados (Tiger Series)</a></button>
+            <button><a href="#alistamiento">Registro de Alistamiento</a></button>
+        </ul>
+    </nav>
+
+    <main>
+        
+        <section id="inicio">
+            <h2>El desarrollo de la tecnología de blindados en Alemania</h2>
+            <p>El renacimiento de la fuerza acorazada alemana fue un proceso complejo que desafió las estrictas prohibiciones impuestas por el Tratado de Versalles tras la Gran Guerra. Inicialmente, el desarrollo se llevó a cabo en la sombra, utilizando centros de pruebas clandestinos y acuerdos de cooperación secretos, como la escuela de blindados de Kama en la Unión Soviética. Bajo la visión estratégica de figuras como Heinz Guderian, Alemania no solo se enfocó en el diseño de los vehículos, sino en la creación de una doctrina revolucionaria: la Blitzkrieg o 'Guerra Relámpago'. Esta doctrina exigía tanques que combinaran velocidad, potencia de fuego y, sobre todo, una comunicación constante mediante radio, una innovación técnica que daba a los comandantes de Panzer una ventaja táctica decisiva sobre sus rivales.</p>
+            <br>
+            <p>La evolución comenzó con los Panzer I y II, diseñados originalmente como plataformas de entrenamiento y transición, pero que terminaron liderando las invasiones de Polonia y Francia. Sin embargo, la verdadera columna vertebral de la Panzerwaffe se consolidó con el Panzer III, especializado en el combate contra otros tanques, y el Panzer IV, concebido como un vehículo de apoyo con un cañón de mayor calibre. A medida que el conflicto avanzaba y los blindados alemanes se enfrentaban a modelos soviéticos superiores como el T-34, la ingeniería del Tercer Reich dio un salto hacia el blindaje inclinado y la potencia bruta de los cañones de alta velocidad, culminando en los imponentes Panther y Tiger. Este desarrollo representó una carrera armamentística sin precedentes donde la sofisticación mecánica alemana a menudo se enfrentó al desafío de la producción en masa y la escasez de recursos al final de la guerra.</p>
+            
+            <hr> </section>
+
+        <section id="modelos-destacados">
+            <h2>Modelos Destacados</h2>
+            
+            <article>
+                <h3>El Panzer IV, el caballo de batalla</h3>
+                <p>Conocido por su versatilidad en todos los frentes, el Panzer IV contaba con un confiable motor Maybach. Gracias a sus constantes actualizaciones de blindaje y armamento, fue el único tanque alemán que se mantuvo en producción continua durante toda la guerra.</p>
+                <img src="images/panzer-iv-ausf-h-in-action.jpg" alt="Panzer IV" width="500" height="300">
+            </article>
+            <br> 
+            <article>
+                <h3>El Panther (Pz.Kpfw. V)</h3>
+                <p>Diseñado como respuesta directa al T-34 soviético, el Panther introdujo un blindaje frontal fuertemente inclinado y montaba un potente cañón de 75 mm de caña larga, letal a largas distancias.</p>
+                <img src="images/48700809888_20f35fe4e9_b.jpg" alt="Fotografía histórica de un tanque Panther en el frente" width="500" height="300">
+            </article>
+            <br>
+            <article>
+                <h3>El legendario Tiger I (Pz.Kpfw. VI Ausf. E)</h3>
+                <p>Fue el primer tanque alemán en montar el temido cañón de 88 mm, originalmente diseñado como pieza antiaérea. Aunque era mecánicamente complejo y costoso de producir, su blindaje frontal de 100 mm lo hacía prácticamente invulnerable a la mayoría de los proyectiles aliados en el momento de su aparición en 1942</p>
+                <img src="images/Tiger_131_(7527948486).jpg" alt="Legendario Tiger 1 en exhibición" width="500" height="300">
+            </article>
+            <br>
+            <article>
+                <h3>Tiger II: El Rey de los Tigres (Pz.Kpfw. VI Ausf. B "Königstiger")</h3>
+                <p>Combinaba el grueso blindaje del Tiger I con el diseño inclinado del Panther, creando una fortaleza móvil casi imposible de penetrar frontalmente. Utilizaba una versión aún más potente del cañón de 88 mm (KwK 43 L/71), capaz de destruir casi cualquier tanque enemigo a distancias superiores a los 2 kilómetros. Su mayor debilidad fue su excesivo peso (cerca de 70 toneladas), que causaba constantes fallas en el motor y la transmisión.</p>
+                <img src="images/maxresdefault.jpg" alt="Tiger II en exhibicion" width="500" height="300">
+            </article>
+            <br>
+            <a href="https://daspanzermuseum.de/" target="_blank">Visitar el Museo de Blindados de Münster para más detalles técnicos</a>
+
+        </section>
+
+        <aside>
+            <h3>¿Sabías que...?</h3>
+            <p>El Panzer VIII 'Maus' fue el tanque más pesado jamás construido, pesando 188 toneladas.</p>
+            <p>Los nombres de "felinos" (Tiger, Panther) fueron sugeridos para intimidar al enemigo y facilitar la identificación.</p>
+        </aside>
+
+        <section id="alistamiento">
+            <h2>Únete al Boletín de Historia Técnica</h2>
+            
+            <form action="join.html" method="POST">
+                <label for="nombre">Nombre de historiador/estudiante:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Introduce tu nombre" required><br><br>
+
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="tu-correo@ejemplo.com" required><br><br>
+
+                <label for="fecha_nac">Fecha de nacimiento:</label>
+                <input type="date" id="fecha_nac" name="fecha_nac"><br><br>
+
+                <p>Interés principal (puedes elegir varios):</p>
+                <input type="checkbox" id="interes_mecanica" name="interes" value="mecanica">
+                <label for="interes_mecanica">Especificaciones mecánicas</label><br>
+                
+                <input type="checkbox" id="interes_estrategia" name="interes" value="estrategia">
+                <label for="interes_estrategia">Estrategias de combate</label><br>
+                
+                <input type="checkbox" id="interes_museos" name="interes" value="museos">
+                <label for="interes_museos">Restauración de museos</label><br><br>
+
+                <p>¿Cuál es tu serie favorita?</p>
+                <input type="radio" id="serie_panzer" name="serie_favorita" value="panzer">
+                <label for="serie_panzer">Serie Panzer (I al IV)</label><br>
+                
+                <input type="radio" id="serie_heavy" name="serie_favorita" value="heavy">
+                <label for="serie_heavy">Serie Heavy (Tiger/Tiger II)</label><br>
+                
+                <input type="radio" id="serie_panther" name="serie_favorita" value="panther">
+                <label for="serie_panther">Serie Panther</label><br><br>
+                <a href="join.html">
+                    <button type="submit">Enviar Registro</button>
+                </a>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Actividad Autonoma - Programacion Front End</p>
+        <p>Contenido estructurado con fines académicos y no ideologicos.</p>
+    </footer>
+
+</body>
+</html>
